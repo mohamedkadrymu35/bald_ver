@@ -16,7 +16,7 @@ import starIcon from "../star.png";
 //  forwards to the current frontend + backend. When the GitHub Pages
 //  URL changes, update this one line (no trailing slash).
 // ============================================================
-const REDIRECT_BASE = "https://mkadry24688-eng.github.io/qr_balady/";
+const REDIRECT_BASE = "https://mohamedkadrymu35.github.io/bald_qr/";
 
 // Single source of truth for the QR target: the stable redirect URL that
 // carries the certificate id + type. Used by both the QR image and the
